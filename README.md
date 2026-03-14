@@ -2,7 +2,7 @@
 
 A production-grade AI-powered voice agent system that enables real-time multilingual conversations with patients to book, reschedule, cancel, and manage clinical appointments. Supports **English**, **Hindi**, and **Tamil** with sub-450ms response latency.
 
-![Architecture](docs/architecture.md)
+
 
 ## ✨ Key Features
 
@@ -191,6 +191,3 @@ Language is automatically detected and persisted per patient profile.
 | Observability | OpenTelemetry |
 | Deployment | Docker Compose |
 
-## 📄 License
-
-MIT License — see [LICENSE](LICENSE) for details.
